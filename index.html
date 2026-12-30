@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pharmacy Management System</title><link rel="stylesheet" href="style.css"></head><body>
+
+<header><h1>Pharmacy Management System</h1><p>Medicine inventory, stock and expiry tracking.</p></header>
+<main>
+<form id="medForm" class="row">
+<input id="name" placeholder="Medicine name" required>
+<input id="batch" placeholder="Batch no" required>
+<input id="expiry" type="date" required>
+<input id="stock" type="number" min="0" placeholder="Stock" required>
+<input id="price" type="number" min="0" step="0.01" placeholder="Price (BDT)" required>
+<button type="submit" id="submitBtn">Add medicine</button>
+</form>
+<div class="row"><input id="search" placeholder="Search medicines"></div>
+<table><thead><tr><th>Name</th><th>Batch</th><th>Expiry</th><th>Stock</th><th>Price</th><th>Status</th><th>Actions</th></tr></thead>
+<tbody id="rows"></tbody></table>
+</main>
+<script src="app.js"></script></body></html>
